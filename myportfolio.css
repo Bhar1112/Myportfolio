@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  color: #333;
+  transition: 0.3s;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10%;
+  background: #222;
+}
+
+.logo {
+  color: #fff;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav button {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: linear-gradient(to right, #00adb5, #393e46);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: white;
+  color: #00adb5;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Sections */
+section {
+  padding: 60px 10%;
+  background: white;
+  margin-bottom: 10px;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skills span {
+  background: #00adb5;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+/* Cards */
+.projects,
+#experience,
+#education {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Dark Mode */
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark section {
+  background: #1e1e1e;
+}
+
+.dark .card {
+  background: #2a2a2a;
+}
+
+.dark header,
+.dark footer {
+  background: #000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+}
+/* ================= CONTACT SECTION ================= */
+#contact {
+  background: linear-gradient(135deg, #00adb5, #393e46);
+  color: #ffffff;
+  text-align: center;
+  padding: 70px 10%;
+}
+
+#contact h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Contact Info Boxes */
+#contact p {
+  font-size: 18px;
+  margin: 12px auto;
+  padding: 14px 20px;
+  max-width: 520px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+/* Hover Effect */
+#contact p:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Links */
+#contact a {
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* ================= DARK MODE SUPPORT ================= */
+.dark #contact {
+  background: linear-gradient(135deg, #000000, #1e1e1e);
+}
+
+.dark #contact p {
+  background: rgba(255, 255, 255, 0.1);
+}
